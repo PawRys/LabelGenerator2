@@ -188,6 +188,10 @@ function clearForm(): void {
   gap: var(--s-3);
 }
 
+#btn-add {
+  font-weight: 700;
+}
+
 .input-wrapper {
   align-items: center;
 
