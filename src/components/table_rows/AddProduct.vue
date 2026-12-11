@@ -152,6 +152,7 @@ function clearForm(): void {
           v-model="pieces_input"
         />
 
+        <button type="submit" id="btn-add" class="action">+</button>
         <button type="button" @click.prevent="clearForm()" v-if="hasValues()" class="ghost">
           <ResetIcon />
         </button>
@@ -160,7 +161,6 @@ function clearForm(): void {
 
     <div class="input-wrapper button-wrapper inline-flex">
       <BTN_Upload type="button" id="btn-pdf">Dodaj pliki*</BTN_Upload>
-      <button type="submit" id="btn-add" class="action">Dodaj</button>
     </div>
 
     <div class="appendix-wrapper">

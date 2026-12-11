@@ -23,15 +23,11 @@ withDefaults(
     :style="{ color }"
     aria-hidden="true"
   >
-    <!-- okrężna strzałka resetu -->
-    <path
-      d="M5 9C6.1 5.8 8.9 4 12 4C16.4 4 20 7.6 20 12C20 16.4 16.4 20 12 20C8.8 20 6 18.1 5 15"
-      :stroke="color"
-      :stroke-width="strokeWidth"
-      stroke-linecap="round"
-    />
+    <!-- okrąg -->
+    <circle cx="12" cy="12" r="8" :stroke="color" :stroke-width="strokeWidth" />
 
-    <!-- grot -->
-    <path d="M5 4.5V9H9.5" :stroke="color" :stroke-width="strokeWidth" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- krzyżyk (X) -->
+    <path d="M9.5 9.5L14.5 14.5" :stroke="color" :stroke-width="strokeWidth" stroke-linecap="round" />
+    <path d="M14.5 9.5L9.5 14.5" :stroke="color" :stroke-width="strokeWidth" stroke-linecap="round" />
   </svg>
 </template>
