@@ -218,6 +218,7 @@ function clearForm(): void {
 
 .appx-one {
   gap: var(--s-8);
+  font-size: 1rem;
 }
 
 .appx-two {
