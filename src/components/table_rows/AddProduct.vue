@@ -152,7 +152,7 @@ function clearForm(): void {
           v-model="pieces_input"
         />
 
-        <button type="submit" id="btn-add" class="action">+</button>
+        <button type="submit" id="btn-add" class="action">⤶</button>
         <button type="button" @click.prevent="clearForm()" v-if="hasValues()" class="ghost">
           <ResetIcon />
         </button>
@@ -190,6 +190,7 @@ function clearForm(): void {
 
 #btn-add {
   font-weight: 700;
+  font-size: 1rem;
 }
 
 .input-wrapper {
